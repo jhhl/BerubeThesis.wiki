@@ -53,4 +53,25 @@ estimated duration: 95.059592 sec
 shoreline sounds (not docks)
 ```
 
-I'vc converted them all to 22000Hz and Mp3 to make them smaller.
+I've converted them all to 22000Hz and Mp3 to make them smaller.
+
+---
+
+### COLOR MAP
+
+0,8,f in general:
+
+|type|color|
+|--|--|
+|1_smoke_wind.mp3 |#808080|
+|2_clouds.mp3 |#C0C0C0|
+|3_rain.mp3 |#404080|
+|4_valleys.mp3 |#804000|
+|5_sky.mp3 |#80C0F0|
+|6_moon.mp3 |#C08080|
+|7_boats.mp3 |#80f080|
+|8_habitations.mp3 |#f080f0|
+|9_docks.mp3 |#f08000|
+|10_water.mp3 |#0040C0|
+
+
