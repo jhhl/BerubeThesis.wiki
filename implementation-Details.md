@@ -74,4 +74,12 @@ I've converted them all to 22000Hz and Mp3 to make them smaller.
 |9_docks.mp3 |#f08000|
 |10_water.mp3 |#0040C0|
 
+## preparing svgs
+
+- trace over original in Pixelmator
+- clean up vertices
+- save as .pxm
+- delete original image and export as .svg
+- undo the delete
+
 
