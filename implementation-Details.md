@@ -76,7 +76,7 @@ I've converted them all to 22000Hz and Mp3 to make them smaller.
 
 ## preparing svgs
 
-- trace over original in Pixelmator
+- trace over original in Pixelmator, using color codes
 - clean up vertices
 - save as .pxm
 - delete original image and export as .svg
