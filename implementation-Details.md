@@ -5,7 +5,7 @@
 - - Painting2_audioComponent.jpg
 
 - ten sounds:
-
+```
 File:           sounds/Thesis/1_smoke_wind.mp3
 Data format:     2 ch,  22050 Hz, '.mp3' 
 estimated duration: 199.732245 sec
@@ -51,6 +51,6 @@ File:           sounds/Thesis/10_water.mp3
 Data format:     2 ch,  22050 Hz, '.mp3'
 estimated duration: 95.059592 sec
 shoreline sounds (not docks)
-
+```
 
 I'vc converted them all to 22000Hz and Mp3 to make them smaller.
