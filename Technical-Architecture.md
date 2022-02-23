@@ -6,7 +6,7 @@ Already done:
 issues:
 
 - in full screen, sometimes the coordinates aren't right
-- sometimes the sounds don't fire
+- sometimes the sounds don't fire or are cut off at the start
 - fullscreen support on tablets will need another way to do toggle in and out in a way that makes sense.
 I don't know if "pinching" is possible in a webapp. Zoom / shrink should have audio clues.
 
