@@ -61,7 +61,7 @@ I've converted them all to 22000Hz and Mp3 to make them smaller.
 
 0,8,f in general:
 
-|type|color|
+|type/sound |color|
 |--|--|
 |1_smoke_wind.mp3 |#808080|
 |2_clouds.mp3 |#C0C0C0|
@@ -73,6 +73,9 @@ I've converted them all to 22000Hz and Mp3 to make them smaller.
 |8_habitations.mp3 |#f080f0|
 |9_docks.mp3 |#f08000|
 |10_water.mp3 |#0040C0|
+## Picture Map Data
+There's a javascript file that only has the picture Map Data set up in it:
+Here's the formatting details [[PictureMapData]]
 
 ## preparing svgs
 
@@ -82,7 +85,9 @@ I've converted them all to 22000Hz and Mp3 to make them smaller.
 - delete original image and export as .svg
 - undo the delete
 Now you have to clean up the .svg
-- if it's like `"M 23 24 L 89 242 Z"` , make it like `"M23 24 L89 242 Z"`
-- make sure the color codes are right.
+- if it's like `"M 23 24 L 89 242 Z"` , make it like `"M23 24 L89 242 Z"` (I might change the parser though)
+- make sure the color codes are right! Including what case the 'abcdef' is in; it should match the entries in the map
+
+
 
 
