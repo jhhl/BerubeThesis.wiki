@@ -4,7 +4,7 @@ This project is to build the **Accessible Paintings** research webapp
 
 - [[Emails about this project]]
 - [[How to install]]
-- [[implementation Details]]
+- [[Implementation Details]]
 - [[Technical Architecture]]
 - [[Credits]]
 
