@@ -76,10 +76,13 @@ I've converted them all to 22000Hz and Mp3 to make them smaller.
 
 ## preparing svgs
 
-- trace over original in Pixelmator, using color codes
+- trace over original in Pixelmator, using color codes. Name those shapes so you can see them in the SVG!
 - clean up vertices
 - save as .pxm
 - delete original image and export as .svg
 - undo the delete
+Now you have to clean up the .svg
+- if it's like `"M 23 24 L 89 242 Z"` , make it like `"M23 24 L89 242 Z"`
+- make sure the color codes are right.
 
 
