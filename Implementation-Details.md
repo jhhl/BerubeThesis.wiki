@@ -1,8 +1,12 @@
 # Implementation details
 
 - two images: 
-- - Painting1_audioComponent.jpg 
-- - Painting2_audioComponent.jpg
+- - Painting1.jpg 
+- - Painting2.jpg
+
+- their corresponding svg files that denote the active areas
+- - Painting1.svg
+- - Painting2.svg
 
 - ten sounds:
 ```
